@@ -1,0 +1,299 @@
+/* Reset and Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background: #fff;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 8%;
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 22px;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.navbar ul li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.navbar ul li a:hover {
+  color: #6a0dad;
+}
+
+.nav-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.btn {
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+  text-decoration: none;
+  text-align: center;
+  display: inline-block;
+}
+
+.btn-outline {
+  border: 2px solid #6a0dad;
+  color: #6a0dad;
+  background: #fff;
+}
+
+.btn-outline:hover {
+  background: #6a0dad;
+  color: #fff;
+}
+
+.btn-primary {
+  background: #6a0dad;
+  color: #fff;
+  border: none;
+}
+
+.btn-primary:hover {
+  background: #520b9b;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 8%;
+  background: linear-gradient(to right, #fff, #fdf2ff);
+  flex-wrap: wrap;
+}
+
+.hero-text {
+  flex: 1;
+  max-width: 500px;
+}
+
+.hero-text h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.hero-text p {
+  margin-bottom: 20px;
+}
+
+.signup-form {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.signup-form input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.signup-form button {
+  flex: 1;
+  min-width: 100px;
+}
+
+/* Hero Images */
+.hero-images {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 1;
+  align-items: center;
+}
+
+.hero-images img {
+  width: 250px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Leaderboard */
+.leaderboard {
+  padding: 60px 8%;
+  text-align: center;
+}
+
+.leaderboard h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.leaderboard h2 span {
+  color: #6a0dad;
+}
+
+.leaderboard p {
+  margin-bottom: 20px;
+  color: #555;
+}
+
+.leaderboard table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: auto;
+  max-width: 800px;
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.leaderboard table th,
+.leaderboard table td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+}
+
+.leaderboard table th {
+  background: #f7f7f7;
+  text-align: left;
+}
+
+/* Steps Section */
+.steps {
+  padding: 60px 8%;
+  text-align: center;
+  background: #fafafa;
+}
+
+.steps h2 {
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+.steps h2 span {
+  color: #6a0dad;
+}
+
+.steps-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.step {
+  text-align: center;
+  max-width: 200px;
+}
+
+.step h3 {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.green { color: green; }
+.orange { color: orange; }
+.red { color: red; }
+
+/* Featured Jobs */
+.jobs {
+  padding: 60px 8%;
+  text-align: center;
+}
+
+.jobs h2 {
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+.jobs h2 span {
+  color: #6a0dad;
+}
+
+.job-cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.job-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  max-width: 280px;
+  text-align: left;
+}
+
+.job-card h4 {
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.job-card p {
+  margin-bottom: 10px;
+  font-size: 14px;
+  color: #555;
+}
+
+.job-card .btn {
+  margin-right: 8px;
+  margin-top: 5px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .navbar ul {
+    display: none;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .signup-form {
+    flex-direction: column;
+  }
+
+  .hero-images {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .steps-container {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .job-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+}
